@@ -1,0 +1,5 @@
+{
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && g++ $fileName -o $fileNameWithoutExt.exe -lws2_32 -I C:/Users/alexx/OneDrive/Desktop/Project/include -L C:/Users/alexx/OneDrive/Desktop/Project/lib -lViGEmClient -lsetupapi && .\\$fileNameWithoutExt.exe"
+    }
+}
